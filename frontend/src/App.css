@@ -1,0 +1,110 @@
+.App {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: #2c3e50 !important;
+}
+
+.card {
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  border: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.card-header {
+  background-color: #2c3e50;
+  color: white;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background-color: #3498db;
+  border-color: #3498db;
+}
+
+.btn-primary:hover {
+  background-color: #2980b9;
+  border-color: #2980b9;
+}
+
+.table th {
+  background-color: #34495e;
+  color: white;
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+.search-container {
+  margin-bottom: 20px;
+}
+
+.role-badge {
+  font-size: 0.8em;
+  margin-left: 10px;
+}
+.sidebar-section {
+    padding: 10px 15px;
+    font-weight: bold;
+    color: #6c757d;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    margin-top: 10px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.nav-link {
+    padding: 12px 15px;
+    border-radius: 5px;
+    margin: 2px 0;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: #e9ecef;
+    transform: translateX(5px);
+}
+
+.offcanvas-header {
+    background-color: #2c3e50;
+    color: white;
+}
+.star-rating {
+    display: inline-block;
+}
+
+.star {
+    transition: color 0.2s ease;
+}
+
+.star:hover {
+    transform: scale(1.2);
+}
+
+.sidebar-section {
+    padding: 10px 15px;
+    font-weight: bold;
+    color: #6c757d;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    margin-top: 10px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.nav-link {
+    padding: 12px 15px;
+    border-radius: 5px;
+    margin: 2px 0;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: #e9ecef;
+    transform: translateX(5px);
+}
